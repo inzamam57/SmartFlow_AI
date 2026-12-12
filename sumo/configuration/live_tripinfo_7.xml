@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-12T11:09:57.511974+05:30 by Eclipse SUMO GUI 1.29.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\network\corridor.net.xml"/>
+        <route-files value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\routes\corridor_office_rush_seed42.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\configuration\live_tripinfo_7.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+        <step-length value="1.00"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="false"/>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="27114"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="veh_0002" depart="2.00" departLane="N3_J3_1" departPos="4.50" departSpeed="12.91" departDelay="0.65" arrival="54.00" arrivalLane="J3_S3_1" arrivalPos="189.60" arrivalSpeed="12.20" duration="52.00" routeLength="395.50" waitingTime="14.00" waitingCount="1" stopTime="0.00" timeLoss="20.70" rerouteNo="0" devices="tripinfo_veh_0002" vType="private_car" speedFactor="1.16" vaporized=""/>
+    <tripinfo id="veh_0040" depart="12.00" departLane="N4_J4_1" departPos="4.80" departSpeed="12.78" departDelay="0.53" arrival="54.00" arrivalLane="J4_S4_1" arrivalPos="189.60" arrivalSpeed="12.13" duration="42.00" routeLength="395.20" waitingTime="5.00" waitingCount="1" stopTime="0.00" timeLoss="10.58" rerouteNo="0" devices="tripinfo_veh_0040" vType="company_car" speedFactor="1.15" vaporized=""/>
+    <tripinfo id="veh_0004" depart="2.00" departLane="S3_J3_1" departPos="5.10" departSpeed="10.35" departDelay="0.03" arrival="58.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="9.72" duration="56.00" routeLength="394.90" waitingTime="12.00" waitingCount="1" stopTime="0.00" timeLoss="17.22" rerouteNo="0" devices="tripinfo_veh_0004" vType="suv" speedFactor="0.93" vaporized=""/>
+    <tripinfo id="veh_0038" depart="12.00" departLane="N3_J3_1" departPos="4.80" departSpeed="11.22" departDelay="0.79" arrival="58.00" arrivalLane="J3_S3_1" arrivalPos="189.60" arrivalSpeed="10.52" duration="46.00" routeLength="395.20" waitingTime="4.00" waitingCount="1" stopTime="0.00" timeLoss="10.12" rerouteNo="0" devices="tripinfo_veh_0038" vType="company_car" speedFactor="1.01" vaporized=""/>
+    <tripinfo id="veh_0056" depart="16.00" departLane="N1_J1_1" departPos="4.50" departSpeed="12.63" departDelay="0.98" arrival="59.00" arrivalLane="J1_S1_1" arrivalPos="189.60" arrivalSpeed="11.77" duration="43.00" routeLength="395.50" waitingTime="3.00" waitingCount="1" stopTime="0.00" timeLoss="11.29" rerouteNo="0" devices="tripinfo_veh_0056" vType="private_car" speedFactor="1.14" vaporized=""/>
+    <tripinfo id="veh_0070" depart="23.00" departLane="N3_J3_1" departPos="4.80" departSpeed="12.84" departDelay="0.32" arrival="59.00" arrivalLane="J3_S3_1" arrivalPos="189.60" arrivalSpeed="12.18" duration="36.00" routeLength="395.20" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.12" rerouteNo="0" devices="tripinfo_veh_0070" vType="company_car" speedFactor="1.16" vaporized=""/>
+    <tripinfo id="veh_0033" depart="10.00" departLane="S3_J3_1" departPos="4.80" departSpeed="11.09" departDelay="0.44" arrival="60.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="10.78" duration="50.00" routeLength="395.20" waitingTime="7.00" waitingCount="1" stopTime="0.00" timeLoss="13.47" rerouteNo="0" devices="tripinfo_veh_0033" vType="company_car" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="veh_0062" depart="19.00" departLane="N4_J4_1" departPos="11.60" departSpeed="11.11" departDelay="0.69" arrival="61.00" arrivalLane="J4_S4_1" arrivalPos="189.60" arrivalSpeed="10.84" duration="42.00" routeLength="388.40" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.70" rerouteNo="0" devices="tripinfo_veh_0062" vType="city_bus" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="veh_0035" depart="11.00" departLane="S3_J3_1" departPos="4.80" departSpeed="8.59" departDelay="0.78" arrival="62.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="9.73" duration="51.00" routeLength="395.20" waitingTime="6.00" waitingCount="1" stopTime="0.00" timeLoss="12.37" rerouteNo="0" devices="tripinfo_veh_0035" vType="company_car" speedFactor="0.94" vaporized=""/>
+    <tripinfo id="veh_0043" depart="12.00" departLane="S3_J3_1" departPos="4.50" departSpeed="4.85" departDelay="0.11" arrival="63.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="11.68" duration="51.00" routeLength="395.50" waitingTime="5.00" waitingCount="1" stopTime="0.00" timeLoss="17.05" rerouteNo="0" devices="tripinfo_veh_0043" vType="private_car" speedFactor="1.06" vaporized=""/>
+    <tripinfo id="veh_0073" depart="25.00" departLane="S4_J4_1" departPos="6.10" departSpeed="10.80" departDelay="0.49" arrival="63.00" arrivalLane="J4_N4_1" arrivalPos="189.60" arrivalSpeed="10.38" duration="38.00" routeLength="393.90" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="0.99" rerouteNo="0" devices="tripinfo_veh_0073" vType="delivery_van" speedFactor="0.97" vaporized=""/>
+    <tripinfo id="veh_0046" depart="14.00" departLane="S3_J3_1" departPos="6.10" departSpeed="4.24" departDelay="1.83" arrival="65.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="10.31" duration="51.00" routeLength="393.90" waitingTime="4.00" waitingCount="1" stopTime="0.00" timeLoss="14.53" rerouteNo="0" devices="tripinfo_veh_0046" vType="delivery_van" speedFactor="0.98" vaporized=""/>
+    <tripinfo id="veh_0069" depart="23.00" departLane="S2_J2_1" departPos="4.80" departSpeed="9.73" departDelay="0.86" arrival="67.00" arrivalLane="J2_N2_1" arrivalPos="189.60" arrivalSpeed="9.56" duration="44.00" routeLength="395.20" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.65" rerouteNo="0" devices="tripinfo_veh_0069" vType="company_car" speedFactor="0.88" vaporized=""/>
+    <tripinfo id="veh_0063" depart="20.00" departLane="S3_J3_1" departPos="5.10" departSpeed="9.68" departDelay="0.85" arrival="69.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="9.59" duration="49.00" routeLength="394.90" waitingTime="1.00" waitingCount="1" stopTime="0.00" timeLoss="7.79" rerouteNo="0" devices="tripinfo_veh_0063" vType="suv" speedFactor="0.87" vaporized=""/>
+    <tripinfo id="veh_0064" depart="21.00" departLane="S3_J3_1" departPos="4.80" departSpeed="5.71" departDelay="1.67" arrival="71.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="13.25" duration="50.00" routeLength="395.20" waitingTime="1.00" waitingCount="1" stopTime="0.00" timeLoss="19.88" rerouteNo="0" devices="tripinfo_veh_0064" vType="company_car" speedFactor="1.21" vaporized=""/>
+    <tripinfo id="veh_0116" depart="33.00" departLane="N4_J4_1" departPos="5.10" departSpeed="10.61" departDelay="0.78" arrival="72.00" arrivalLane="J4_S4_1" arrivalPos="189.60" arrivalSpeed="10.14" duration="39.00" routeLength="394.90" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="1.37" rerouteNo="0" devices="tripinfo_veh_0116" vType="suv" speedFactor="0.95" vaporized=""/>
+    <tripinfo id="veh_0136" depart="36.00" departLane="N2_J2_1" departPos="4.80" departSpeed="11.39" departDelay="0.91" arrival="72.00" arrivalLane="J2_S2_1" arrivalPos="189.60" arrivalSpeed="10.71" duration="36.00" routeLength="395.20" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="1.12" rerouteNo="0" devices="tripinfo_veh_0136" vType="company_car" speedFactor="1.02" vaporized=""/>
+    <tripinfo id="veh_0065" depart="24.00" departLane="S3_J3_1" departPos="11.60" departSpeed="6.83" departDelay="4.01" arrival="73.00" arrivalLane="J3_N3_1" arrivalPos="189.60" arrivalSpeed="10.90" duration="49.00" routeLength="388.40" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="13.52" rerouteNo="0" devices="tripinfo_veh_0065" vType="city_bus" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="veh_0140" depart="36.00" departLane="S2_J2_1" departPos="4.80" departSpeed="11.87" departDelay="0.32" arrival="73.00" arrivalLane="J2_N2_1" arrivalPos="189.60" arrivalSpeed="11.63" duration="37.00" routeLength="395.20" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.27" rerouteNo="0" devices="tripinfo_veh_0140" vType="company_car" speedFactor="1.07" vaporized=""/>
+</tripinfos>

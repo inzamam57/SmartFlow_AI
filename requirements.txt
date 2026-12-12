@@ -1,0 +1,33 @@
+# Simulation (EPL-2.0)
+eclipse-sumo>=1.20.0
+traci>=1.20.0
+sumolib>=1.20.0
+
+# Machine Learning & Data (BSD-3-Clause / MIT)
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+minisom>=2.3.3
+
+# Backend (MIT / BSD)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+SQLAlchemy>=2.0.35
+
+# Frontend & Visualization (Apache-2.0 / MIT / Matplotlib)
+streamlit>=1.40.0
+plotly>=5.24.0
+matplotlib>=3.9.0
+requests>=2.32.0
+
+# Computer Vision (Optional Phase 8: Apache-2.0 / AGPL-3.0)
+opencv-python>=4.10.0
+ultralytics>=8.3.0
+
+# Testing & Quality (MIT)
+pytest>=8.3.0
+httpx>=0.27.0
+ruff>=0.7.0

@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+    <vType id="company_car" vClass="passenger" length="4.7" minGap="2.0" accel="2.7" decel="4.5" maxSpeed="15.50" sigma="0.30" color="0.06,0.65,0.91" />
+    <vType id="private_car" vClass="passenger" length="4.4" minGap="2.0" accel="2.6" decel="4.5" maxSpeed="15.00" sigma="0.38" color="0.38,0.65,0.98" />
+    <vType id="suv" vClass="passenger" length="5.0" minGap="2.2" accel="2.3" decel="4.2" maxSpeed="14.50" sigma="0.35" color="0.96,0.75,0.18" />
+    <vType id="motorcycle" vClass="motorcycle" length="2.2" minGap="1.4" accel="3.2" decel="5.0" maxSpeed="16.00" sigma="0.40" color="0.52,0.80,0.09" />
+    <vType id="delivery_van" vClass="delivery" length="6.0" minGap="2.4" accel="1.9" decel="3.8" maxSpeed="13.20" sigma="0.32" color="0.18,0.83,0.75" />
+    <vType id="city_bus" vClass="bus" length="11.5" minGap="3.0" accel="1.2" decel="3.2" maxSpeed="11.80" sigma="0.25" color="0.66,0.33,0.97" />
+    <vType id="heavy_truck" vClass="truck" length="9.5" minGap="3.0" accel="1.1" decel="3.2" maxSpeed="11.50" sigma="0.28" color="0.98,0.45,0.09" />
+    <route id="eb_full" edges="W0_J1 J1_J2 J2_J3 J3_J4 J4_E5" />
+    <route id="wb_full" edges="E5_J4 J4_J3 J3_J2 J2_J1 J1_W0" />
+    <route id="ns_j1" edges="N1_J1 J1_S1" />
+    <route id="sn_j1" edges="S1_J1 J1_N1" />
+    <route id="ns_j2" edges="N2_J2 J2_S2" />
+    <route id="sn_j2" edges="S2_J2 J2_N2" />
+    <route id="ns_j3" edges="N3_J3 J3_S3" />
+    <route id="sn_j3" edges="S3_J3 J3_N3" />
+    <route id="ns_j4" edges="N4_J4 J4_S4" />
+    <route id="sn_j4" edges="S4_J4 J4_N4" />
+    <route id="turn_w0_s2" edges="W0_J1 J1_J2 J2_S2" />
+    <route id="turn_n1_e5" edges="N1_J1 J1_J2 J2_J3 J3_J4 J4_E5" />
+    <route id="turn_s2_e5" edges="S2_J2 J2_J3 J3_J4 J4_E5" />
+    <route id="turn_e5_n3" edges="E5_J4 J4_J3 J3_N3" />
+    <route id="turn_n4_w0" edges="N4_J4 J4_J3 J3_J2 J2_J1 J1_W0" />
+    <vehicle id="veh_0000" type="private_car" route="eb_full" depart="0.00" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0001" type="company_car" route="eb_full" depart="2.12" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0002" type="private_car" route="wb_full" depart="3.67" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0003" type="private_car" route="eb_full" depart="4.17" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0004" type="company_car" route="wb_full" depart="4.71" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0005" type="company_car" route="eb_full" depart="4.88" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0006" type="private_car" route="turn_w0_s2" depart="5.54" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0007" type="heavy_truck" route="eb_full" depart="5.86" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0008" type="company_car" route="eb_full" depart="6.02" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0009" type="private_car" route="eb_full" depart="6.03" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0010" type="suv" route="turn_s2_e5" depart="6.72" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0011" type="city_bus" route="sn_j3" depart="6.96" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0012" type="company_car" route="turn_n1_e5" depart="7.74" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0013" type="private_car" route="turn_e5_n3" depart="8.51" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0014" type="delivery_van" route="eb_full" depart="9.20" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0015" type="heavy_truck" route="turn_s2_e5" depart="9.23" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0016" type="private_car" route="wb_full" depart="9.71" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0017" type="private_car" route="eb_full" depart="9.93" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0018" type="company_car" route="wb_full" depart="10.20" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0019" type="heavy_truck" route="eb_full" depart="12.20" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0020" type="private_car" route="sn_j3" depart="12.44" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0021" type="delivery_van" route="eb_full" depart="13.17" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0022" type="delivery_van" route="eb_full" depart="13.24" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0023" type="suv" route="turn_e5_n3" depart="13.69" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0024" type="motorcycle" route="wb_full" depart="14.42" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0025" type="private_car" route="eb_full" depart="16.55" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0026" type="delivery_van" route="eb_full" depart="16.77" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0027" type="city_bus" route="ns_j4" depart="16.81" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0028" type="private_car" route="eb_full" depart="16.88" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0029" type="delivery_van" route="wb_full" depart="16.94" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0030" type="private_car" route="wb_full" depart="17.43" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0031" type="suv" route="ns_j3" depart="17.64" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0032" type="private_car" route="wb_full" depart="18.76" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0033" type="company_car" route="wb_full" depart="18.91" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0034" type="suv" route="turn_n1_e5" depart="19.09" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0035" type="private_car" route="wb_full" depart="19.25" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0036" type="company_car" route="wb_full" depart="19.70" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0037" type="private_car" route="eb_full" depart="19.73" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0038" type="suv" route="wb_full" depart="20.11" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0039" type="heavy_truck" route="turn_w0_s2" depart="21.24" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0040" type="private_car" route="wb_full" depart="21.47" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0041" type="private_car" route="eb_full" depart="21.69" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0042" type="suv" route="wb_full" depart="21.98" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0043" type="private_car" route="eb_full" depart="22.28" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0044" type="delivery_van" route="eb_full" depart="22.39" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0045" type="city_bus" route="eb_full" depart="22.82" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0046" type="suv" route="eb_full" depart="24.74" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0047" type="private_car" route="eb_full" depart="25.38" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0048" type="motorcycle" route="eb_full" depart="25.78" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0049" type="company_car" route="eb_full" depart="26.19" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0050" type="heavy_truck" route="wb_full" depart="26.25" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0051" type="company_car" route="wb_full" depart="26.42" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0052" type="company_car" route="sn_j2" depart="28.14" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0053" type="city_bus" route="turn_s2_e5" depart="30.02" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0054" type="private_car" route="wb_full" depart="30.72" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0055" type="suv" route="wb_full" depart="31.95" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0056" type="suv" route="turn_n1_e5" depart="31.97" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0057" type="motorcycle" route="eb_full" depart="32.51" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0058" type="heavy_truck" route="ns_j4" depart="33.52" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0059" type="company_car" route="eb_full" depart="37.20" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0060" type="company_car" route="eb_full" depart="37.47" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0061" type="company_car" route="ns_j4" depart="38.02" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0062" type="private_car" route="eb_full" depart="38.41" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0063" type="motorcycle" route="wb_full" depart="38.93" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0064" type="company_car" route="eb_full" depart="40.94" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0065" type="private_car" route="eb_full" depart="40.95" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0066" type="private_car" route="wb_full" depart="41.82" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0067" type="motorcycle" route="ns_j3" depart="42.43" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0068" type="private_car" route="eb_full" depart="42.49" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0069" type="company_car" route="ns_j3" depart="42.62" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0070" type="company_car" route="ns_j1" depart="42.90" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0071" type="private_car" route="eb_full" depart="43.73" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0072" type="suv" route="wb_full" depart="44.30" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0073" type="motorcycle" route="wb_full" depart="46.10" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0074" type="private_car" route="sn_j1" depart="46.29" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0075" type="motorcycle" route="eb_full" depart="48.50" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0076" type="delivery_van" route="eb_full" depart="48.93" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0077" type="company_car" route="eb_full" depart="49.71" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0078" type="company_car" route="ns_j4" depart="52.17" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0079" type="private_car" route="turn_n4_w0" depart="52.44" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0080" type="private_car" route="sn_j3" depart="53.11" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0081" type="company_car" route="eb_full" depart="54.33" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0082" type="company_car" route="sn_j1" depart="54.44" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0083" type="company_car" route="eb_full" depart="55.00" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0084" type="delivery_van" route="turn_s2_e5" depart="56.58" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0085" type="private_car" route="wb_full" depart="56.70" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0086" type="suv" route="eb_full" depart="57.47" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0087" type="company_car" route="eb_full" depart="57.57" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0088" type="delivery_van" route="ns_j3" depart="58.38" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0089" type="company_car" route="sn_j4" depart="58.93" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0090" type="private_car" route="sn_j3" depart="59.30" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0091" type="private_car" route="eb_full" depart="59.36" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0092" type="private_car" route="eb_full" depart="60.15" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0093" type="suv" route="wb_full" depart="62.08" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0094" type="delivery_van" route="wb_full" depart="62.21" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0095" type="private_car" route="eb_full" depart="63.63" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0096" type="company_car" route="ns_j4" depart="64.33" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0097" type="private_car" route="eb_full" depart="64.44" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0098" type="heavy_truck" route="eb_full" depart="64.66" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0099" type="delivery_van" route="eb_full" depart="64.86" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0100" type="company_car" route="turn_e5_n3" depart="65.37" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0101" type="private_car" route="wb_full" depart="66.35" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0102" type="suv" route="turn_n1_e5" depart="66.45" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0103" type="suv" route="eb_full" depart="68.54" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0104" type="company_car" route="eb_full" depart="68.69" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0105" type="suv" route="eb_full" depart="68.84" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0106" type="company_car" route="eb_full" depart="69.15" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0107" type="company_car" route="ns_j2" depart="70.24" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0108" type="company_car" route="eb_full" depart="70.30" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0109" type="heavy_truck" route="eb_full" depart="70.34" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0110" type="company_car" route="ns_j4" depart="70.53" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0111" type="delivery_van" route="sn_j2" depart="71.36" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0112" type="company_car" route="wb_full" depart="71.92" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0113" type="company_car" route="ns_j3" depart="72.65" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0114" type="delivery_van" route="wb_full" depart="76.10" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0115" type="company_car" route="turn_n1_e5" depart="76.58" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0116" type="private_car" route="eb_full" depart="76.79" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0117" type="city_bus" route="wb_full" depart="78.10" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0118" type="private_car" route="sn_j1" depart="79.16" departLane="best" departSpeed="max" />
+    <vehicle id="veh_0119" type="company_car" route="wb_full" depart="79.61" departLane="best" departSpeed="max" />
+    <person id="ped_000" depart="5.76">
+        <walk from="W0_J1" to="J1_J2" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_001" depart="7.15">
+        <walk from="N1_J1" to="J1_S1" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_002" depart="11.42">
+        <walk from="J1_J2" to="J2_J3" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_003" depart="18.64">
+        <walk from="N2_J2" to="J2_S2" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_004" depart="20.91">
+        <walk from="J2_J3" to="J3_J4" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_005" depart="23.29">
+        <walk from="N3_J3" to="J3_S3" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_006" depart="25.72">
+        <walk from="J3_J4" to="J4_E5" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_007" depart="30.53">
+        <walk from="N4_J4" to="J4_S4" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_008" depart="33.42">
+        <walk from="W0_J1" to="J1_J2" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_009" depart="39.85">
+        <walk from="N1_J1" to="J1_S1" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_010" depart="50.77">
+        <walk from="J1_J2" to="J2_J3" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_011" depart="57.59">
+        <walk from="N2_J2" to="J2_S2" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_012" depart="64.84">
+        <walk from="J2_J3" to="J3_J4" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_013" depart="68.82">
+        <walk from="N3_J3" to="J3_S3" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_014" depart="71.02">
+        <walk from="J3_J4" to="J4_E5" departPos="-20" arrivalPos="20" />
+    </person><person id="ped_015" depart="76.10">
+        <walk from="N4_J4" to="J4_S4" departPos="-20" arrivalPos="20" />
+    </person>
+</routes>

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Local DB
+.env
+*.db
+*.sqlite
+*.sqlite3
+data/generated/*.csv
+data/reports/*.csv
+data/reports/*.png
+data/models/*.pkl
+logs/*.log
+
+# SUMO runtime outputs
+sumo/configuration/*.tripinfo.xml
+sumo/configuration/*.summary.xml
+sumo/configuration/*.queue.xml
+sumo/configuration/*.log
+
+# IDE
+.vscode/
+.idea/

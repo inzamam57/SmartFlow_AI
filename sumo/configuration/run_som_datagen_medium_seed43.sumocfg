@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+    <input>
+        <net-file value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\network\corridor.net.xml" />
+        <route-files value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\routes\corridor_medium_seed43.rou.xml" />
+    </input><time>
+        <begin value="0" />
+        <end value="240" />
+        <step-length value="1.00" />
+    </time><processing>
+        <time-to-teleport value="300" />
+        <ignore-route-errors value="false" />
+    </processing><output>
+        <tripinfo-output value="C:\Users\Asus\OneDrive\Desktop\AI_Traffic\sumo\configuration\tripinfo_som_datagen_medium_seed43.xml" />
+    </output>
+</configuration>
